@@ -7,14 +7,14 @@
 **A free Minecraft launcher with a living night-sky interface.**
 Pick a version, press Play. Astra takes care of the rest.
 
-[![Latest release](https://img.shields.io/github/v/release/Strictly-Saad/Strictly-Saad.github.io?label=latest&color=3b9dff)](https://github.com/Strictly-Saad/Strictly-Saad.github.io/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Strictly-Saad/Strictly-Saad.github.io/total?color=22d3ee)](https://github.com/Strictly-Saad/Strictly-Saad.github.io/releases)
+[![Latest release](https://img.shields.io/github/v/release/simply-Saad/simply-Saad.github.io?label=latest&color=3b9dff)](https://github.com/simply-Saad/simply-Saad.github.io/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/simply-Saad/simply-Saad.github.io/total?color=22d3ee)](https://github.com/simply-Saad/simply-Saad.github.io/releases)
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-3b9dff)
 ![Price](https://img.shields.io/badge/price-free-4ade80)
 
-### [⬇ Download for Windows](https://github.com/Strictly-Saad/Strictly-Saad.github.io/releases/latest/download/AstraLauncher-Setup.exe)
+### [⬇ Download for Windows](https://github.com/simply-Saad/simply-Saad.github.io/releases/latest/download/AstraLauncher-Setup.exe)
 
-[Website](https://strictly-saad.github.io) · [All releases](https://github.com/Strictly-Saad/Strictly-Saad.github.io/releases) · [Report a bug](https://github.com/Strictly-Saad/Strictly-Saad.github.io/issues/new)
+[Website](https://simply-saad.github.io) · [All releases](https://github.com/simply-Saad/simply-Saad.github.io/releases) · [Report a bug](https://github.com/simply-Saad/simply-Saad.github.io/issues/new)
 
 </div>
 
@@ -32,7 +32,7 @@ Pick a version, press Play. Astra takes care of the rest.
 
 ## Quick start
 
-1. **[Download the installer](https://github.com/Strictly-Saad/Strictly-Saad.github.io/releases/latest/download/AstraLauncher-Setup.exe)** (`AstraLauncher-Setup.exe`).
+1. **[Download the installer](https://github.com/simply-Saad/simlpy-Saad.github.io/releases/latest/download/AstraLauncher-Setup.exe)** (`AstraLauncher-Setup.exe`).
 2. **Run it** and follow the steps. You can add a desktop shortcut on the way.
 3. **Open Astra Launcher** from the Start menu or your desktop.
 4. In the **Accounts** tab, type a name and click **Add local profile**.
@@ -74,7 +74,7 @@ Not yet. They are not built into the installer, so vanilla Minecraft is the supp
 
 ## Found a bug?
 
-Thank you for helping make Astra better. Please [open an issue](https://github.com/Strictly-Saad/Strictly-Saad.github.io/issues/new) and include:
+Thank you for helping make Astra better. Please [open an issue](https://github.com/simply-Saad/simply-Saad.github.io/issues/new) and include:
 
 1. What you expected and what happened instead.
 2. The Minecraft version you tried to play.
