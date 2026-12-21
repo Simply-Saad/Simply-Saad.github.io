@@ -87,4 +87,4 @@ If you installed Astra Launcher, thank you. Starring this repository and sharing
 
 ---
 
-<sub>Astra Launcher is an independent project by Strictly-Saad. It is not affiliated with, endorsed by, or connected to Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios.</sub>
+<sub>Astra Launcher is a project by Saad.</sub>
